@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>慢遊拾記 隱私權與支援</title>
+<meta name="description" content="慢遊拾記（Raccollect）iPhone 旅行手帳 App 的隱私權政策與使用支援。Privacy policy and support for Raccollect.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, friendly, plain-spoken — the fine print of a travel journal, written like a note tucked in its pages.
+   IDEA: a kraft-paper journal page; the raccoon keeps your memories safe in its pocket.
+   PICTURE: night sky with a moon and stars, the raccoon hugging its journal (same as the app icon).
+   COLOUR and TYPE: forest green #4F6B3A dominant, kraft #E8D5B0 / paper #F6EBD3 support, night navy #1F2A44 hero; Noto Sans TC.
+   LAYOUT: same structure as the Traveloth page — hero, sticky section links, single-column sections. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#F6EBD3,#1b1712);--card:light-dark(#fffaf0,#272019);
+ --ink:light-dark(#3E2C1E,#efe3cf);--muted:light-dark(#6f5c49,#b9a88f);
+ --green:light-dark(#4F6B3A,#9fbf86);--mint:light-dark(#E8D5B0,#33291f);
+ --line:light-dark(#e0cfae,#3a3026);--hero:#1F2A44;--heroInk:#F6EBD3}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.twinkle{animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "Noto Sans TC",system-ui,-apple-system,"PingFang TC",sans-serif;overflow-x:clip}
+a{color:var(--green);text-underline-offset:3px}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1040px;margin:0 auto}
+.hero{background:var(--hero);color:var(--heroInk)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:#E8D5B0;font-size:18px}
+.brand svg{width:26px;height:26px}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.1;margin:14px 0 12px;text-wrap:balance}
+.lede{color:#d8cbb3;font-size:17px;margin:0 0 22px;max-width:34em}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font-weight:500;text-decoration:none;background:#9fbf86;color:#1F2A44}
+.btn.ghost{background:transparent;color:#E8D5B0;border:1.5px solid #E8D5B0}
+.pic{width:100%;aspect-ratio:5/4;display:block}
+.twinkle{animation:tw 3.2s ease-in-out infinite}
+.twinkle:nth-child(2n){animation-delay:1.1s}.twinkle:nth-child(3n){animation-delay:2s}
+@keyframes tw{50%{opacity:.25}}
+nav.scroll{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:4px;padding:8px max(5vw,16px);white-space:nowrap;overflow-x:auto}
+nav.scroll a{flex:none;padding:8px 14px;border-radius:999px;text-decoration:none;color:var(--ink);font-weight:500;font-size:15px}
+nav.scroll a:hover,nav.scroll a:focus-visible{background:var(--mint);outline:none}
+section h2{font-size:clamp(24px,3vw,32px);line-height:1.2;margin:0 0 6px}
+.meta{color:var(--muted);font-size:14px;margin:0 0 24px}
+section h3{font-size:19px;margin:28px 0 6px}
+section p,section li{max-width:68ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,32px)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:8px 0 8px}
+.fact{background:var(--mint);border-radius:14px;padding:14px 16px}
+.fact b{display:block;color:var(--green);font-size:15px;margin-bottom:2px}
+.fact span{font-size:14.5px;color:var(--ink)}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;color:var(--muted);font-size:14px}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;font-weight:500;padding:10px 0;min-height:44px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--green)}
+details[open] summary::after{content:"－"}
+summary:focus-visible{outline:2px solid var(--green);outline-offset:4px;border-radius:6px}
+details p,details ol{margin:0 0 12px;color:var(--ink)}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.mail code{font-size:16px;background:var(--mint);padding:6px 10px;border-radius:8px;overflow-wrap:anywhere}
+.copy{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--green);background:transparent;color:var(--green);font:inherit;font-weight:500;cursor:pointer}
+.copy:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+.en{border-top:6px solid var(--mint)}
+@media(max-width:700px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.pic{max-width:420px;margin:0 auto}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--muted);font-weight:700}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <div class="brand">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg>
+        慢遊拾記 Raccollect
+      </div>
+      <h1>隱私權政策與使用支援</h1>
+      <p class="lede">旅行回來，把回憶一頁一頁撿回手帳裡。這一頁用白話說明 App 會用到哪些資料、怎麼保護你的日記，以及遇到問題時怎麼找到我們。</p>
+      <div class="btns">
+        <a class="btn" href="#privacy">隱私權政策</a>
+        <a class="btn ghost" href="#support">使用支援</a>
+        <a class="btn ghost" href="#english">English</a>
+      </div>
+    </div>
+    <svg class="pic" viewBox="0 0 500 400" role="img" aria-label="夜空下的月亮和星星，浣熊抱著手帳坐在山丘上">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#18213A"/><stop offset="1" stop-color="#2D3B5E"/></linearGradient>
+        <clipPath id="frame"><rect width="500" height="400" rx="28"/></clipPath>
+      </defs>
+      <g clip-path="url(#frame)">
+        <rect width="500" height="400" fill="url(#sky)"/>
+        <circle cx="390" cy="88" r="40" fill="#F6E7B8"/>
+        <circle cx="390" cy="88" r="62" fill="#F6E7B8" opacity=".12"/>
+        <g fill="#F6E7B8">
+          <circle class="twinkle" cx="70" cy="60" r="3"/><circle class="twinkle" cx="150" cy="110" r="2.2"/>
+          <circle class="twinkle" cx="250" cy="50" r="2.6"/><circle class="twinkle" cx="300" cy="140" r="2"/>
+          <circle class="twinkle" cx="460" cy="180" r="2.4"/><circle class="twinkle" cx="40" cy="170" r="2"/>
+        </g>
+        <path d="M0 320 C 110 280 220 300 300 290 S 440 270 500 290 V400 H0Z" fill="#4F6B3A"/>
+        <path d="M0 350 C 130 330 260 360 360 345 S 470 330 500 340 V400 H0Z" fill="#3B5230"/>
+        <g fill="#E8D5B0" opacity=".9"><circle cx="40" cy="372" r="5"/><circle cx="62" cy="380" r="3.5"/></g>
+        <image href="raccoon.png" x="140" y="96" width="220" height="247" preserveAspectRatio="xMidYMid meet"/>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<nav class="scroll" aria-label="章節">
+  <a href="#privacy">隱私權政策</a>
+  <a href="#data">會用到的資料</a>
+  <a href="#network">連線與第三方</a>
+  <a href="#rights">你的權利</a>
+  <a href="#support">使用支援</a>
+  <a href="#faq">常見問題</a>
+  <a href="#contact">聯絡我們</a>
+  <a href="#english">English</a>
+</nav>
+
+<main>
+<section class="band" id="privacy">
+  <div class="wrap">
+    <h2>隱私權政策</h2>
+    <p class="meta">生效日期：2026 年 12 月 10 日（1.0 版起）・ 適用 App：慢遊拾記（Raccollect）iOS 版</p>
+    <div class="facts">
+      <div class="fact"><b>不需要註冊帳號</b><span>打開就能寫，不收集姓名、電話或 Email。</span></div>
+      <div class="fact"><b>日記和照片只存在你的手機</b><span>我們沒有伺服器，看不到你寫了什麼。</span></div>
+      <div class="fact"><b>沒有廣告、沒有追蹤</b><span>不使用分析工具，不跨 App 追蹤你。</span></div>
+      <div class="fact"><b>可以上鎖</b><span>用 Face ID、Touch ID 或手機密碼保護你的手帳。</span></div>
+    </div>
+    <p>「慢遊拾記」（以下稱「本 App」）是一本旅行手帳，讓你寫日記、放照片、收集足跡徽章和地區印章。日記是很私人的東西，所以本 App 設計成不碰你的個人資料：所有手帳、照片與設定都只儲存在你自己的裝置上，不會上傳到任何伺服器。以下說明本 App 會用到哪些資料、用途是什麼，以及你可以怎麼控制。</p>
+
+    <h3 id="data">一、本 App 會用到的資料</h3>
+    <div class="card">
+      <table class="stack">
+        <thead><tr><th>資料</th><th>用途</th><th>存放位置</th></tr></thead>
+        <tbody>
+          <tr><td>你寫的手帳：旅程名稱、目的地、日期、日記、心情、花費、去過的地點</td><td>顯示與編輯你的手帳，並從內容算出足跡徽章、地區印章和「那年的這時候」等回憶。</td><td>只存在你的裝置</td></tr>
+          <tr><td>你放進手帳的照片</td><td>顯示在每日頁和照片牆。本 App 使用系統的照片挑選器，只拿得到你選的那幾張，不需要、也不會要求整個相簿的權限。照片會縮小後存進 App。</td><td>只存在你的裝置</td></tr>
+          <tr><td>Face ID／Touch ID／手機密碼（只有你打開「上鎖」時）</td><td>打開 App 前確認是你本人。驗證完全由 iOS 處理，本 App 只會知道「成功或失敗」，拿不到你的臉部、指紋或密碼。</td><td>由 iOS 在裝置上處理</td></tr>
+          <tr><td>每晚提醒（只有你允許通知時）</td><td>旅程中和回來後兩天，晚上提醒你寫幾句日記。</td><td>本機通知，不經過任何伺服器</td></tr>
+          <tr><td>從「懶得趕路」匯入的行程（只有你選擇匯入時）</td><td>同一位開發者的「懶得趕路」App 會把行程（名稱、日期、景點名稱與位置、時間）放在兩款 App 在你手機上的共用空間，本 App 讀取後複製成一本手帳。整個過程都在你的手機上，不經過網路。</td><td>只存在你的裝置</td></tr>
+          <tr><td>匯出備份（只有你按下「匯出備份」時）</td><td>把所有手帳和照片打包成一個 zip 檔，交給 iOS 的分享選單；要存到哪裡、傳給誰，由你決定。</td><td>你選擇的位置</td></tr>
+          <tr><td>App 設定、看過的徽章與印章、打賞次數</td><td>記住你的偏好，以及哪些徽章已經跳過通知。</td><td>只存在你的裝置</td></tr>
+          <tr><td>打賞（「請浣熊吃點心」）</td><td>你自願請浣熊吃點心支持開發。付款全程由 Apple 的 App Store 處理，本 App 和開發者都拿不到你的付款資料；打賞不會解鎖任何功能。</td><td>由 Apple 處理</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>本 App 的開發者不會收集、儲存、出售或分享你的個人資料，也沒有自己的伺服器接收你的資料。</p>
+
+    <h3 id="network">二、連線與第三方服務</h3>
+    <p>寫手帳、看回憶、收集徽章和印章都不需要網路。本 App 只有在以下情況會連線：</p>
+    <ul>
+      <li><b>Apple App Store（StoreKit）</b>：讀取打賞項目的價格、處理打賞付款，以及你按「給我們評分」時。<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 隱私權政策</a></li>
+      <li><b>開啟網頁與 App Store 頁面</b>：你在設定頁按「隱私權政策」「使用支援」或「旅行三兄弟」時，會開啟本頁（由 GitHub Pages 提供）或 App Store 的 App 頁面。<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub 隱私權聲明</a></li>
+    </ul>
+    <p>地區印章是用 App 內建的地名清單和你寫下的地點比對出來的，不會把你的地點送到網路上查詢。本 App 不會取用你的定位。</p>
+
+    <h3 id="rights">三、你的權利與資料刪除</h3>
+    <ul>
+      <li>你可以隨時在書架長按一本手帳刪除它，或在每日頁刪除單張照片。刪除後無法復原。</li>
+      <li>刪除本 App 時，存在裝置上的所有手帳、照片與設定也會一併刪除。目前本 App 沒有 iCloud 同步，刪除前如果想保留，請先在「設定 → 匯出備份」存一份。</li>
+      <li>你可以在 iPhone 的「設定」中隨時關閉本 App 的通知；關閉後本 App 仍可正常使用，只是不會提醒你寫日記。</li>
+    </ul>
+
+    <h3>四、兒童隱私</h3>
+    <p>本 App 不針對 13 歲以下兒童設計，也不會在知情的情況下收集兒童的個人資料。</p>
+
+    <h3>五、意見回饋</h3>
+    <p>如果你透過 Email 寫信給我們，我們只會用你的信件內容與 Email 地址回覆你、改善 App，不會用於其他用途或提供給第三方。</p>
+
+    <h3>六、政策更新</h3>
+    <p>如果本政策有重大變更（例如之後加入 iCloud 同步），我們會更新本頁的內容與生效日期，並在 App 更新說明中告知。</p>
+  </div>
+</section>
+
+<section class="band" id="support" style="background:var(--mint)">
+  <div class="wrap">
+    <h2>使用支援</h2>
+    <p class="meta">遇到問題先看看下面的常見問題；找不到答案的話，歡迎直接寫信給我們。</p>
+
+    <div class="card" id="faq">
+      <details open><summary>怎麼建立第一本手帳？</summary>
+        <p>在「書架」按右上角的「＋」，填上旅程名稱和出發、回來的日期，存檔後就會自動建好每一天的頁面。點任何一天就能寫日記、選心情、記下去了哪裡、放照片。</p></details>
+      <details><summary>地區印章是怎麼蓋上的？</summary>
+        <p>在每日頁「去了哪裡」寫下地點（中文、英文或景點名稱都可以，例如「淺草寺」「Kyoto」），寫到台灣縣市、日本都道府縣或各國大城市，就會自動蓋上那裡的章。只有已經過去的日子才會蓋章。</p></details>
+      <details><summary>章蓋錯了，或想蓋清單上沒有的地方？</summary>
+        <p>在每日頁點那個章，選「拿掉這個章」；想自己補蓋就按「蓋章」從清單挑。清單上沒有的地方（例如「墾丁」），可以在「足跡」分頁按右上角「＋」自己做一個章，之後地點寫到就會自動蓋。</p></details>
+      <details><summary>怎麼從「懶得趕路」匯入行程？</summary>
+        <p>在「懶得趕路」打開一趟行程，從右上角選單按「寫成手帳（慢遊拾記）」；或在本 App 書架按「＋」→「從懶得趕路匯入…」。每天去了哪些地方會自動填好，日記則留給你自己寫。匯入是複製一份，之後兩邊各改各的；想拿最新的行程，在手帳頁右上角按「從懶得趕路更新」。</p></details>
+      <details><summary>換手機後，手帳還在嗎？</summary>
+        <p>目前本 App 還沒有 iCloud 同步，手帳只存在這支手機。換手機前，請在「設定 → 匯出備份」把手帳和照片打包存到「檔案」或電腦。從備份還原的功能會在之後的版本加入。</p></details>
+      <details><summary>打開上鎖後，Face ID 失敗怎麼辦？</summary>
+        <p>解鎖畫面可以改用手機密碼解鎖。如果手機沒有設定密碼，就沒辦法打開上鎖，請先到 iPhone「設定 → Face ID 與密碼」設好密碼。</p></details>
+      <details><summary>沒有收到每晚提醒？</summary>
+        <ol><li>到 iPhone「設定 → 通知」確認「慢遊拾記」的通知已開啟。</li><li>在 App「設定」確認「每晚提醒」已打開、時間正確。</li><li>提醒只會在旅程中和回來後兩天出現；那天已經寫了就不會再提醒。</li></ol></details>
+      <details><summary>App 要收費嗎？</summary>
+        <p>不用，所有功能都免費，也沒有廣告。設定裡的「請浣熊吃點心」是自願打賞，付款由 App Store 處理，打賞不會解鎖任何功能。</p></details>
+    </div>
+
+    <h3 id="contact">聯絡我們</h3>
+    <div class="mail">
+      <code id="email">killerneo19@yahoo.com.tw</code>
+      <button class="copy" type="button" data-copy="killerneo19@yahoo.com.tw">複製 Email</button>
+      <a href="mailto:killerneo19@yahoo.com.tw?subject=%E6%85%A2%E9%81%8A%E6%8B%BE%E8%A8%98%20%E5%95%8F%E9%A1%8C%E5%9B%9E%E5%A0%B1">寫信給我們</a>
+    </div>
+    <p class="meta" style="margin-top:12px">來信時附上 iPhone 型號、iOS 版本和截圖，可以幫我們更快找到問題。</p>
+  </div>
+</section>
+
+<section class="band en" id="english" lang="en">
+  <div class="wrap">
+    <h2>Privacy Policy &amp; Support (English)</h2>
+    <p class="meta">Effective date: December 10, 2026 (from version 1.0) · App: Raccollect (慢遊拾記) for iOS</p>
+    <p>Raccollect is a travel journal app. It needs no account, has no ads or analytics, and does not track you. Your journals and photos are stored only on your device. The developer does not collect, store, sell or share your personal data, and runs no server that receives it.</p>
+    <h3>Data the app uses</h3>
+    <ul>
+      <li><b>Your journals</b> — trip names, destinations, dates, diary entries, moods, spending and places. Stored only on your device and used to show your journals and work out badges, region stamps and memories.</li>
+      <li><b>Photos you add</b> — picked with the system photo picker, so the app only receives the photos you choose and never asks for access to your whole library. Photos are resized and stored only on your device.</li>
+      <li><b>Face ID / Touch ID / passcode</b> — only if you turn on the lock. Authentication is handled entirely by iOS; the app only learns whether it succeeded and never receives your face, fingerprint or passcode data.</li>
+      <li><b>Evening reminders</b> — local notifications, only if you allow notifications. Nothing is sent to a server.</li>
+      <li><b>Trips imported from Traveloth</b> — only when you choose to import. Traveloth, by the same developer, places your trip (name, dates, place names and locations, times) in a storage area the two apps share on your iPhone, and Raccollect copies it into a journal. Nothing goes over the network.</li>
+      <li><b>Backup export</b> — only when you tap Export Backup. Your journals and photos are packed into a zip file and handed to the iOS share sheet; you decide where it goes.</li>
+      <li><b>Settings, badges and stamps you have seen, tip count</b> — stored only on your device.</li>
+      <li><b>Tips (“Treat the raccoon”)</b> — optional. Payment is handled entirely by Apple’s App Store; neither the app nor the developer receives your payment details. Tips do not unlock any feature.</li>
+    </ul>
+    <h3>Network and third-party services</h3>
+    <p>Writing, browsing memories and collecting badges and stamps work offline. The app connects only to <b>Apple’s App Store (StoreKit)</b> to load tip prices, process tips and request a rating, and opens this page (hosted on GitHub Pages) or App Store pages when you tap those links in Settings. Region stamps are matched against a list built into the app; your places are never sent online. The app does not use your location.</p>
+    <h3>Deleting your data</h3>
+    <p>Delete a journal from the bookshelf (long-press it) or a photo from its day page; deletion cannot be undone. Deleting the app removes all journals, photos and settings from your device. The app has no iCloud sync yet, so use Settings → Export Backup first if you want to keep a copy. The app is not directed to children under 13. If this policy changes, we will update this page and its effective date.</p>
+    <h3>Support</h3>
+    <p>Questions or feedback: <b>killerneo19@yahoo.com.tw</b>. Please include your iPhone model, iOS version and a screenshot if possible.</p>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">© 2026 慢遊拾記 Raccollect ・ 旅行回來，把回憶撿回手帳裡。</div>
+</footer>
+
+<script>
+{
+  for (const b of document.querySelectorAll('.copy')) {
+    b.addEventListener('click', async () => {
+      const original = b.textContent;
+      try {
+        await navigator.clipboard.writeText(b.dataset.copy);
+        b.textContent = '已複製';
+      } catch (e) {
+        b.textContent = '請手動複製上方地址';
+      }
+      setTimeout(() => { b.textContent = original; }, 2000);
+    });
+  }
+}
+</script>
+</body>
+</html>
