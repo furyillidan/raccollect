@@ -127,7 +127,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
 <section class="band" id="privacy">
   <div class="wrap">
     <h2>隱私權政策</h2>
-    <p class="meta">生效日期：2026 年 12 月 10 日（1.0 版起）；1.1 版更新：加入 iCloud 同步、從備份還原、從相簿找照片、分享成圖片、回憶短片、用照片做貼紙、從「鼠算一下」帶入花費；1.2 版更新：加入桌面小工具、「那年的今天」通知、足跡地圖、手記建議、匯出 PDF 和年度回顧、刪除所有手帳・ 適用 App：慢遊拾記（Raccollect）iOS 版</p>
+    <p class="meta">生效日期：2026 年 12 月 10 日（1.0 版起）；1.1 版更新：加入 iCloud 同步、從備份還原、從相簿找照片、分享成圖片、回憶短片、用照片做貼紙、從「鼠算一下」帶入花費；1.2 版更新：加入桌面小工具、「那年的今天」通知、足跡地圖、手記建議、匯出 PDF 和年度回顧、刪除所有手帳；1.3 版更新：加入從照片找地點、拼貼頁（相機掃票根、貼紙、塗鴉）・ 適用 App：慢遊拾記（Raccollect）iOS 版</p>
     <div class="facts">
       <div class="fact"><b>不需要註冊帳號</b><span>打開就能寫，不收集姓名、電話或 Email。</span></div>
       <div class="fact"><b>日記和照片只存在你的手機</b><span>我們沒有伺服器，看不到你寫了什麼。</span></div>
@@ -144,6 +144,8 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
           <tr><td>你寫的手帳：旅程名稱、目的地、日期、日記、心情、花費、去過的地點</td><td>顯示與編輯你的手帳，並從內容算出足跡徽章、地區印章和「那年的這時候」等回憶。</td><td>你的裝置；開著 iCloud 同步時也在你的 iCloud</td></tr>
           <tr><td>你放進手帳的照片</td><td>顯示在每日頁和照片牆。「從相簿挑選」使用系統的照片挑選器，只拿得到你選的那幾張，不需要相簿權限。照片會縮小後存進 App。</td><td>你的裝置；開著 iCloud 同步時也在你的 iCloud</td></tr>
           <tr><td>相簿（只有你按每日頁的「找這天拍的照片」並允許時）</td><td>讀取照片的拍攝時間，找出旅行那幾天拍的照片讓你挑選；只有你勾選加入的照片會縮小後存進 App，其他照片不會被複製或上傳。你可以只允許部分照片，或隨時在 iPhone「設定 → 隱私權與安全性 → 照片」關掉。</td><td>照片留在你的相簿；加入的存在你的裝置</td></tr>
+          <tr><td>照片的拍攝地點（只有你把照片加進手帳，或按「從照片找地點」時）</td><td>讀取這些照片裡記錄的拍攝位置，換成地名後填進那一天的「去了哪裡」。換地名時只會把座標送到 Apple，照片不會送出去，開發者也拿不到。不想用的話，挑照片時可以在系統挑選器的「選項」關掉位置；填好的地點也可以自己刪掉。</td><td>地名和位置存在你的裝置；開著 iCloud 同步時也在你的 iCloud</td></tr>
+          <tr><td>拼貼頁：票根、貼紙、塗鴉（只有你自己加上去時）</td><td>把票根、貼紙和塗鴉貼進那一天。只有你選「用相機掃票根」並允許時才會用到相機，而且只用來掃描；票根的邊緣在你的 iPhone 上辨識和裁切，不會上傳到任何伺服器。</td><td>你的裝置；開著 iCloud 同步時也在你的 iCloud</td></tr>
           <tr><td>回憶短片（只有你在手帳頁按影片鈕時）</td><td>用這本手帳裡的照片在你的 iPhone 上剪成短片，不會上傳；存進相簿或分享給誰由你決定。配樂可以用 App 內建的曲子，或你自己從「檔案」或「音樂」資料庫挑的歌（挑「音樂」時 iOS 會先問你要不要給權限）；那首歌只用來做這支短片，不會另外保存或傳出去。</td><td>你的裝置；存進相簿或分享時是你選擇的位置</td></tr>
           <tr><td>分享成圖片（只有你按每日頁的分享時）</td><td>把那一天畫成一張卡片圖片，交給 iOS 的分享選單；存進相簿或傳給誰由你決定（存進相簿時 iOS 會先問你）。</td><td>你選擇的位置</td></tr>
           <tr><td>Face ID／Touch ID／手機密碼（只有你打開「上鎖」時）</td><td>打開 App 前確認是你本人。驗證完全由 iOS 處理，本 App 只會知道「成功或失敗」，拿不到你的臉部、指紋或密碼。</td><td>由 iOS 在裝置上處理</td></tr>
@@ -156,7 +158,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
           <tr><td>從「懶得趕路」匯入的行程（只有你選擇匯入時）</td><td>同一位開發者的「懶得趕路」App 會把行程（名稱、日期、景點名稱與位置、時間）放在兩款 App 在你手機上的共用空間，本 App 讀取後複製成一本手帳。整個過程都在你的手機上，不經過網路。</td><td>只存在你的裝置</td></tr>
           <tr><td>從「鼠算一下」帶入的花費（只有兩款都裝了、而且你在鼠算一下記了旅行花費時）</td><td>同一位開發者的「鼠算一下」App 會把你記的旅行花費（名稱、日期、金額、幣別）放在兩款 App 在你手機上的共用空間，本 App 讀取後把那一天的加總填進花費欄（空白的那天才會自動填）。整個過程都在你的手機上，不經過網路。</td><td>只存在你的裝置</td></tr>
           <tr><td>用照片做的貼紙（只有你按「用照片做貼紙」並選了照片時）</td><td>用 iOS 內建的影像辨識在你的 iPhone 上把照片的主角剪下來，做成封面貼紙；照片不會上傳到任何伺服器。</td><td>你的裝置（開著 iCloud 同步時也在你的 iCloud）</td></tr>
-          <tr><td>iCloud 同步（預設開啟，可在「設定 → 同步」關閉）</td><td>你的手帳、照片、封面貼紙和自己做的章，會透過 Apple 的 iCloud（CloudKit 私人資料庫）同步到登入同一個 Apple 帳號的其他 iPhone。資料存在你自己的 iCloud 空間，只有你看得到，開發者無法存取。沒有登入 iCloud 時，手帳只存在這支手機。</td><td>你的 iCloud 帳號（由 Apple 保管）</td></tr>
+          <tr><td>iCloud 同步（預設開啟，可在「設定 → 同步」關閉）</td><td>你的手帳、照片、封面貼紙、拼貼頁和自己做的章，會透過 Apple 的 iCloud（CloudKit 私人資料庫）同步到登入同一個 Apple 帳號的其他 iPhone。資料存在你自己的 iCloud 空間，只有你看得到，開發者無法存取。沒有登入 iCloud 時，手帳只存在這支手機。</td><td>你的 iCloud 帳號（由 Apple 保管）</td></tr>
           <tr><td>匯出備份（只有你按下「匯出備份」時）</td><td>把所有手帳和照片打包成一個 zip 檔，交給 iOS 的分享選單；要存到哪裡、傳給誰，由你決定。</td><td>你選擇的位置</td></tr>
           <tr><td>從備份還原（只有你按下「從備份還原」時）</td><td>讀取你選的備份檔，把裡面的手帳和照片加回本 App。本 App 只讀得到你在檔案選擇器裡選的那個檔案。</td><td>只存在你的裝置</td></tr>
           <tr><td>搜尋</td><td>在你的手機上比對手帳內容，搜尋的字不會被送出去，也不會保存。</td><td>只在你的裝置上處理</td></tr>
@@ -171,11 +173,11 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
     <p>寫手帳、看回憶、收集徽章和印章都不需要網路。本 App 只有在以下情況會連線：</p>
     <ul>
       <li><b>Apple iCloud（CloudKit）</b>：開著 iCloud 同步時，你的手帳和照片會同步到你自己的 iCloud 私人資料庫，只有你的 Apple 帳號能讀取。<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 隱私權政策</a></li>
-      <li><b>Apple 地圖（MapKit）</b>：打開足跡地圖時，從 Apple 下載畫面上的地圖圖塊。你的手帳和地點不會被送出去。<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 隱私權政策</a></li>
+      <li><b>Apple 地圖（MapKit）</b>：打開足跡地圖時，從 Apple 下載畫面上的地圖圖塊；把有拍攝地點的照片加進手帳時，把照片的座標送到 Apple 換成地名。你的日記和照片不會被送出去。<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 隱私權政策</a></li>
       <li><b>Apple App Store（StoreKit）</b>：讀取打賞項目的價格、處理打賞付款，以及你按「給我們評分」時。<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 隱私權政策</a></li>
       <li><b>開啟網頁與 App Store 頁面</b>：你在設定頁按「隱私權政策」「使用支援」或「旅行三兄弟」時，會開啟本頁（由 GitHub Pages 提供）或 App Store 的 App 頁面。<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub 隱私權聲明</a></li>
     </ul>
-    <p>地區印章是用 App 內建的地名清單和你寫下的地點比對出來的，不會把你的地點送到網路上查詢。本 App 不會取用你的定位。</p>
+    <p>地區印章是用 App 內建的地名清單和你寫下的地點比對出來的，不會把你寫的地點送到網路上查詢。本 App 不會取用你手機目前的定位，只會讀你加進手帳的照片裡記錄的拍攝地點。</p>
 
     <h3 id="rights">三、你的權利與資料刪除</h3>
     <ul>
@@ -206,6 +208,8 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
         <p>在「書架」按右上角的「＋」，填上旅程名稱和出發、回來的日期，存檔後就會自動建好每一天的頁面。點任何一天就能寫日記、選心情、記下去了哪裡、放照片。</p></details>
       <details><summary>地區印章是怎麼蓋上的？</summary>
         <p>在每日頁「去了哪裡」寫下地點（中文、英文或景點名稱都可以，例如「淺草寺」「Kyoto」），寫到台灣縣市、日本都道府縣或各國大城市，就會自動蓋上那裡的章。只有已經過去的日子才會蓋章。</p></details>
+      <details><summary>加了照片，為什麼沒有自動填地點？</summary>
+        <p>照片要有拍攝地點才認得出來：截圖、別人傳來的圖通常沒有，拍照時關掉相機的定位也不會有。換成地名需要網路，沒有網路時可以之後在每日頁按「去了哪裡」旁邊的定位鈕再找一次。</p></details>
       <details><summary>章蓋錯了，或想蓋清單上沒有的地方？</summary>
         <p>在每日頁點那個章，選「拿掉這個章」；想自己補蓋就按「蓋章」從清單挑。清單上沒有的地方（例如「墾丁」），可以在「足跡」分頁按右上角「＋」自己做一個章，之後地點寫到就會自動蓋。</p></details>
       <details><summary>怎麼從「懶得趕路」匯入行程？</summary>
@@ -233,13 +237,15 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
 <section class="band en" id="english" lang="en">
   <div class="wrap">
     <h2>Privacy Policy &amp; Support (English)</h2>
-    <p class="meta">Effective date: December 10, 2026 (from version 1.0); updated in version 1.1 for iCloud sync, backup restore, finding trip photos, sharing a day as an image, memory reels, photo stickers and expenses from Calcorn; updated in version 1.2 for Home Screen widgets, On This Day notifications, the footprint map, Journaling Suggestions, PDF and Year in Review export, and Delete All Journals · App: Raccollect (慢遊拾記) for iOS</p>
+    <p class="meta">Effective date: December 10, 2026 (from version 1.0); updated in version 1.1 for iCloud sync, backup restore, finding trip photos, sharing a day as an image, memory reels, photo stickers and expenses from Calcorn; updated in version 1.2 for Home Screen widgets, On This Day notifications, the footprint map, Journaling Suggestions, PDF and Year in Review export, and Delete All Journals; updated in version 1.3 for places from photos and collage pages (camera ticket scanning, stickers, drawing) · App: Raccollect (慢遊拾記) for iOS</p>
     <p>Raccollect is a travel journal app. It needs no account, has no ads or analytics, and does not track you. Your journals and photos are stored on your device and, if iCloud sync is on, in your own iCloud account. The developer does not collect, store, sell or share your personal data, and runs no server that receives it.</p>
     <h3>Data the app uses</h3>
     <ul>
       <li><b>Your journals</b> — trip names, destinations, dates, diary entries, moods, spending and places. Stored only on your device and used to show your journals and work out badges, region stamps and memories.</li>
       <li><b>Photos you add</b> — Choose from Photos uses the system photo picker, so the app only receives the photos you pick and needs no photo access. Photos are resized and stored on your device.</li>
       <li><b>Photo library</b> — only if you use Find Photos Taken This Day and allow access. The app reads when photos were taken to list the ones from your trip; only the photos you select are resized and stored in the app, and nothing else is copied or uploaded. You can allow only some photos, or turn access off at any time in iPhone Settings → Privacy &amp; Security → Photos.</li>
+      <li><b>Where your photos were taken</b> — only when you add photos to a journal or tap Find Places from Photos. The app reads the location saved in those photos and turns it into place names for that day. Only the coordinates are sent to Apple for this; the photos are not, and the developer receives nothing. To avoid it, turn off location under Options in the system photo picker; you can also delete any place that was filled in.</li>
+      <li><b>Collage pages (tickets, stickers, drawings)</b> — only what you add. The camera is used only if you choose to scan a ticket and allow access, and only for scanning. Tickets are detected and cropped on your iPhone and never uploaded to any server. They are stored on your device and, if iCloud sync is on, in your own iCloud.</li>
       <li><b>Memory reels</b> — only when you tap the reel button on a journal. The app turns the photos in that journal into a short video on your iPhone; nothing is uploaded, and you decide whether to save or share it. The soundtrack is one of the app’s built-in tunes, or a song you pick from Files or your music library (iOS asks before giving access to your music library). The song is only used for that video and is never stored separately or sent anywhere.</li>
       <li><b>Sharing a day as an image</b> — only when you tap Share on a day page. The app draws that day as a card image and hands it to the iOS share sheet; you decide where it goes (iOS asks before saving it to your photo library).</li>
       <li><b>Face ID / Touch ID / passcode</b> — only if you turn on the lock. Authentication is handled entirely by iOS; the app only learns whether it succeeded and never receives your face, fingerprint or passcode data.</li>
@@ -253,14 +259,14 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
       <li><b>Trips imported from Traveloth</b> — only when you choose to import. Traveloth, by the same developer, places your trip (name, dates, place names and locations, times) in a storage area the two apps share on your iPhone, and Raccollect copies it into a journal. Nothing goes over the network.</li>
       <li><b>Expenses from Calcorn</b> — only when both apps are installed and you log travel expenses in Calcorn. Calcorn, by the same developer, places the expenses you log (name, date, amount, currency) in a storage area the two apps share on your iPhone, and Raccollect fills that day’s total into the expense field (only for days where it is empty). Nothing goes over the network.</li>
       <li><b>Photo stickers</b> — only when you tap “Make a Sticker from a Photo” and pick a photo. The subject is cut out on your iPhone with iOS’s built-in image recognition; the photo is never uploaded to any server.</li>
-      <li><b>iCloud sync</b> — on by default; turn it off in Settings → Sync. Journals, photos, cover stickers and custom stamps sync through Apple’s iCloud (CloudKit private database) to iPhones signed in to the same Apple Account. The data lives in your own iCloud storage; only you can see it, and the developer cannot access it.</li>
+      <li><b>iCloud sync</b> — on by default; turn it off in Settings → Sync. Journals, photos, cover stickers, collage pages and custom stamps sync through Apple’s iCloud (CloudKit private database) to iPhones signed in to the same Apple Account. The data lives in your own iCloud storage; only you can see it, and the developer cannot access it.</li>
       <li><b>Backup restore</b> — only when you tap Restore from Backup. The app reads only the file you pick and adds its journals and photos back.</li>
       <li><b>Backup export</b> — only when you tap Export Backup. Your journals and photos are packed into a zip file and handed to the iOS share sheet; you decide where it goes.</li>
       <li><b>Settings, badges and stamps you have seen, tip count</b> — stored only on your device.</li>
       <li><b>Tips (“Treat the raccoon”)</b> — optional. Payment is handled entirely by Apple’s App Store; neither the app nor the developer receives your payment details. Tips do not unlock any feature.</li>
     </ul>
     <h3>Network and third-party services</h3>
-    <p>Writing, browsing memories and collecting badges and stamps work offline. The app connects only to <b>Apple’s iCloud (CloudKit)</b> to sync your journals when iCloud sync is on, to <b>Apple Maps (MapKit)</b> to load map tiles when you open the footprint map, to <b>Apple’s App Store (StoreKit)</b> to load tip prices, process tips and request a rating, and opens this page (hosted on GitHub Pages) or App Store pages when you tap those links in Settings. Region stamps are matched against a list built into the app; your places are never sent online. The app does not use your location.</p>
+    <p>Writing, browsing memories and collecting badges and stamps work offline. The app connects only to <b>Apple’s iCloud (CloudKit)</b> to sync your journals when iCloud sync is on, to <b>Apple Maps (MapKit)</b> to load map tiles when you open the footprint map and to turn the coordinates of photos you add into place names, to <b>Apple’s App Store (StoreKit)</b> to load tip prices, process tips and request a rating, and opens this page (hosted on GitHub Pages) or App Store pages when you tap those links in Settings. Region stamps are matched against a list built into the app; the places you write are never sent online. The app does not use your device’s current location; it only reads the location saved in photos you add.</p>
     <h3>Deleting your data</h3>
     <p>Delete a journal from the bookshelf (long-press it) or a photo from its day page; deletion cannot be undone. To remove everything at once, use Settings → Delete All Journals: it deletes all journals, photos, your own stamps and stickers, and widget data on this iPhone, and with iCloud sync on, in your iCloud and on your other devices too. You confirm your identity and confirm again before anything is deleted. Deleting the app normally removes your journals, photos and settings from your device. Your journals are kept in a storage area shared with our other apps, Traveloth and Calcorn, so if one of them is still installed, iOS may keep that data on the device until all of them are deleted; to be sure, use Delete All Journals before deleting the app. With iCloud sync on, your journals remain in your iCloud and come back if you reinstall; to remove them from iCloud too, use Delete All Journals or go to iPhone Settings → your name → iCloud → Manage Storage. Without sync, use Settings → Export Backup first if you want to keep a copy. The app is not directed to children under 13. If this policy changes, we will update this page and its effective date.</p>
     <h3>Support</h3>
